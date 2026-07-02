@@ -1,4 +1,4 @@
-const CACHE = 'rainbow-pet-clinic-v1';
+const CACHE = 'rainbow-pet-clinic-v2';
 const ASSETS = [
   './',
   './index.html',
